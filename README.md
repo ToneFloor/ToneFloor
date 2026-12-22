@@ -17,7 +17,7 @@
 Audio-reactive room lighting for Windows. It listens to whatever the speakers are
 actually playing - WASAPI loopback, a 2048-point FFT, onset and tempo detection -
 reads the track and its timed lyrics, and turns a screen into light that follows
-the music. Twelve WebGL2 shader presets, word-by-word karaoke, and a colour
+the music. Sixteen WebGL2 shader presets, word-by-word karaoke, and a colour
 palette pulled out of the album art. Write your own shaders by dropping a `.frag`
 file in a folder.
 
